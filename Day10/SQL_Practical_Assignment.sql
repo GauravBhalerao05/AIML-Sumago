@@ -1,5 +1,5 @@
 -- Database
-CREATE DATABASE IF NOT EXISTS company2_db;
+CREATE DATABASE company2_db;
 USE company2_db;
 -- Table Creations
 CREATE TABLE departments (
