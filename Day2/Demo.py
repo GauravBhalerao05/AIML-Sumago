@@ -1,0 +1,7 @@
+tuple = (10, 40, 30, 20, 50)
+print(tuple)
+print("First subject marks: ", tuple[0])
+print("Last subject marks: ", tuple[4])
+print("Sum of all elements: ", sum(tuple))
+print("Highest marks: ", max(tuple))
+print("Lowest marks: ", min(tuple))

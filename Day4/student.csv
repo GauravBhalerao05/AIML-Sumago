@@ -1,0 +1,11 @@
+student_id,first_name,last_name,age,gender,department,gpa,city,email
+101,Aarav,Sharma,20,M,Computer Science,8.9,Pune,aarav.sharma@example.com
+102,Ananya,Patil,21,F,Electronics,9.2,Mumbai,ananya.patil@example.com
+103,Rohan,Deshmukh,19,M,Mechanical,7.8,Nashik,rohan.d@example.com
+104,Priya,Nair,22,F,Information Technology,9.5,Bengaluru,priya.nair@example.com
+105,Vikram,Joshi,20,M,Civil Engineering,8.1,Nagpur,vikram.joshi@example.com
+106,Sneha,Kulkarni,21,F,Computer Science,8.7,Pune,sneha.k@example.com
+107,Kabir,Verma,22,M,Data Science,9.0,Delhi,kabir.verma@example.com
+108,Meera,Iyer,19,F,Electronics,8.4,Chennai,meera.iyer@example.com
+109,Aditya,Rao,20,M,Mechanical,7.5,Hyderabad,aditya.rao@example.com
+110,Divya,Menon,21,F,Information Technology,9.1,Kochi,divya.menon@example.com
